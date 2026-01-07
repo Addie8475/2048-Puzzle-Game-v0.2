@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange_primary">#E8783D</color>
+    <color name="orange_tile_transparent">#33D8682C</color>
+    <color name="tile_empty">#C34A00</color>
+    <color name="tile_2">#EEE4DA</color>
+    <color name="tile_4">#EDE0C8</color>
+    <color name="tile_8">#F2B179</color>
+    <color name="tile_16">#F59563</color>
+    <color name="tile_32">#F67C5F</color>
+    <color name="tile_64">#F65E3B</color>
+    <color name="tile_128">#EDCF72</color>
+    <color name="tile_256">#EDCC61</color>
+    <color name="tile_512">#EDC850</color>
+    <color name="tile_1024">#EDC53F</color>
+    <color name="tile_2048">#EDC22E</color>
+    <color name="tile_super">#FFC600</color>
+</resources>

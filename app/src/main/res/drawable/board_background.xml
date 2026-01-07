@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#00000000" /> <!-- Transparan -->
+    <corners android:radius="10dp"/>
+    <stroke android:width="8dp" android:color="#FADBC5"/> <!-- Border oranye muda -->
+</shape>
+
