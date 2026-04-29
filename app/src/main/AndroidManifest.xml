@@ -12,6 +12,7 @@
         android:theme="@style/Theme._2048">
         <activity
             android:name=".GameActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".InstructionsActivity"
